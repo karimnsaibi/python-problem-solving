@@ -1,4 +1,4 @@
 answer=input("What is the Answer to the Great Question of Life, the Universe, and Everything? ")
-if answer.lower() in ['42','forty two','forty-two']:
+if answer.strip().lower() in ['42','forty two','forty-two']:
     print('yes')
 else: print('no')
