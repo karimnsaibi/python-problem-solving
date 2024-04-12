@@ -9,10 +9,12 @@ def file_type(type,name):
         if file.find(extension)>-1:
             print(f'{name}/{extension}')
             return False
-    return 
+    return True
 
 b=file_type(image,'Image')
 
+while b:
+    
 if b:
     b=file_type(application,'Application')
 
