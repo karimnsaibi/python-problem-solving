@@ -1,4 +1,6 @@
 signs=('*','/','-','+')
 op=('Expression: ')
 x=op[:op.find(' ')]
-y=op[op.find(' ')+1:]
+op=op[op.find(' ')+1:]
+y=op[:op.find(' ')]
+z=op[op.find(' ')+1:]
