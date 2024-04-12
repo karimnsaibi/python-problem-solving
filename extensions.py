@@ -23,9 +23,9 @@ if b:
     print('application/octet-stream')'''
 file = input('file name: ')
 types = {
-    'Image': ('.gif', '.jpg', '.jpeg', '.png'),
-    'Application': ('.pdf', '.zip'),
-    'Text': ('.txt', '.txt2', '.txt3')
+    'image': ('.gif', '.jpg', '.jpeg', '.png'),
+    'application': ('.pdf', '.zip'),
+    'text': ('.txt', '.txt2', '.txt3')
 }
 
 def print_file_type(file, file_types):
