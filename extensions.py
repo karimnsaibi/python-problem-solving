@@ -17,7 +17,8 @@ if b:
 if b:
     for extension in text:
         if extension in file:
-            print(f'application/{extension}')
+            print(extension)
+            print(f'text/{extension}')
             b=False
 if b:
     print('application/octet-stream')
