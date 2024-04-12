@@ -3,6 +3,17 @@ application=('.pdf','.zip')
 text=('.txt')
 
 file=input('file name: ')
-extension=''
-if any(extension in file for extension in image):
-    print(f'image/{extension}')
+
+for extension in image:
+    if extension in file:
+        print(f'image/{extension}')
+    else:
+        for extension in application:
+            if extension in file:
+                print(f'application/{extension}')
+            else:
+                for extension in text:
+                    if extension in file:
+                        print(f'text/{extension}')
+                    else:
+                        print('application/octet-stream')
