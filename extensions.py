@@ -1,19 +1,23 @@
 image=('.gif','.jpg','.jpeg','.png')
 application=('.pdf','.zip')
+text=('.txt')
 
 file=input('file name: ')
 
+b=True
 for extension in image:
     if extension in file:
         print(f'image/{extension}')
-    else:
-        for extension in application:
-            if extension in file:
-                print(f'application/{extension}')
-            else:
-                if '.txt' in file:
-                    print(f'text/{extension}')
-                else:
-                    print('application/octet-stream')
-                    break
-        break
+        b=False
+if b:
+    for extension in application:
+        if extension in file:
+            print(f'application/{extension}')
+            b=False
+if b:
+    for extension in text:
+        if extension in file:
+            print(f'application/{extension}')
+            b=False
+if b:
+    print('application/octet-stream')
