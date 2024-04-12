@@ -6,7 +6,9 @@ extensions=[image,application,text]
 file=input('file name: ')
 
 for extension in extensions:
-    if any(file[file.find('.'):]==f for f in extension):
-        print(file[:file.find('.')]+'/'+f)
+    for type_extension in extension:
+        if type_extension in file:
+            print(file[:file.find('.')]+'/'+type_extension[1:])
+            break
     else:
         print('application/octet-stream')
