@@ -11,7 +11,7 @@ for extension in image:
         b=False
 if b:
     for extension in application:
-        if extension in file:
+        if file.find(extension):
             print(f'application/{extension}')
             b=False
 if b:
