@@ -10,5 +10,5 @@ for extension in extensions:
         if type_extension in file:
             print(file[:file.find('.')]+'/'+type_extension[1:])
             break
-    else:
-        print('application/octet-stream')
+else:
+    print('application/octet-stream')
