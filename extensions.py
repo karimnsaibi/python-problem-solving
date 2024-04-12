@@ -6,20 +6,19 @@ file=input('file name: ')
 
 b=True
 for extension in image:
-    if file.find(extension)>0:
+    if file.find(extension)>-1:
         print(f'image/{extension}')
         b=False
         break
 if b:
     for extension in application:
-        if file.find(extension):
+        if file.find(extension)>-1:
             print(f'application/{extension}')
             b=False
             break
 if b:
     for extension in text:
-        if file.find(extension):
-            print(extension)
+        if file.find(extension)>-1:
             print(f'text/{extension}')
             b=False
             break
