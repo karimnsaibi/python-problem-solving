@@ -15,3 +15,5 @@ for extension in image:
                     print(f'text/{extension}')
                 else:
                     print('application/octet-stream')
+                    break
+        break
