@@ -1,10 +1,8 @@
-types={type:extension, }
 image=('.gif','.jpg','.jpeg','.png')
 application=('.pdf','.zip')
 text=('.txt')
-extensions=[image,application,text]
 
 file=input('file name: ')
 
-for extension in extensions:
-    for f in extension:
+if any(extension in file for extension in image):
+    print(f{'image/extension'})
