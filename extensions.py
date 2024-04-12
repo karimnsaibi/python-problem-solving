@@ -6,19 +6,22 @@ file=input('file name: ')
 
 b=True
 for extension in image:
-    if extension in file:
+    if file.find(extension)>0:
         print(f'image/{extension}')
         b=False
+        break
 if b:
     for extension in application:
         if file.find(extension):
             print(f'application/{extension}')
             b=False
+            break
 if b:
     for extension in text:
-        if extension in file:
+        if file.find(extension):
             print(extension)
             print(f'text/{extension}')
             b=False
+            break
 if b:
     print('application/octet-stream')
