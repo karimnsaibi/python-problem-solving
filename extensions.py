@@ -13,8 +13,6 @@ def file_type(type,name):
 
 b=file_type(image,'Image')
 
-while b:
-    
 if b:
     b=file_type(application,'Application')
 
