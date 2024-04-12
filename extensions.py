@@ -9,8 +9,15 @@ def file_type(type,name):
         if file.find(extension)>-1:
             print(f'{name}/{extension}')
             return False
+    return 
 
-b=file_type(image,'Image') or file_type(application,'Application') or file_type(text,'Text')
+b=file_type(image,'Image')
+
+if b:
+    b=file_type(application,'Application')
+
+if b:
+    b=file_type(text,'Text')
 
 if b:
     print('application/octet-stream')
