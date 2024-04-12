@@ -19,6 +19,7 @@ if b:
 if b:
     for extension in text:
         if file.find(extension)>-1:
+            print(extension)
             print(f'text/{extension}')
             b=False
             break
