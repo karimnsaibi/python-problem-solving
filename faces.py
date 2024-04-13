@@ -1,8 +1,10 @@
 def main():
-
+    print(convert(input()))
 
 def convert(str):
-    return str.replace()
+    str=str.replace(':)','🙂')
+    str=str.replace(':(','🙁')
+    return str
 
 
 if __name__ == "__main__":
