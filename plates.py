@@ -1,13 +1,22 @@
+def is_valid(s):
+    if len(s) < 2 or len(s) > 6:
+        return False
+    if not s[:2].isalpha():
+        return False
+    if not s.isalnum():
+        return False
+    if s[-1].isdigit():
+        return False
+    if '0' in s[:-1]:
+        return False
+    return True
+
 def main():
-    plate = input("Plate: ")
+    plate = input("Enter the vanity plate: ")
     if is_valid(plate):
         print("Valid")
     else:
         print("Invalid")
 
-
-def is_valid(s):
-    return s[:2].isalpha() and 1<len(s)<7 and 
-
-
-main()
+if __name__ == "__main__":
+    main()
