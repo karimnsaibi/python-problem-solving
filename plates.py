@@ -7,7 +7,7 @@ def main():
 
 
 def is_valid(s):
-    return len()
+    return s[:2].isalpha() and 1<len(s)<7 and 
 
 
 main()
