@@ -1,8 +1,15 @@
-while True:
-    try:
-        fuel=eval(input('Fraction: '))
-    except (ValueError, ZeroDivisionError):
-        pass
+def get_fuel():
+    while True:
+        try:
+            return eval(input('Fraction: '))
+        except (ValueError, ZeroDivisionError):
+            pass
+
+fuel=get_fuel()
 if fuel>=0.99:
     print('F')
-    
+elif fuel<=0.1:
+    print('E')
+else:
+    print(f'{fuel*100}%')
+
