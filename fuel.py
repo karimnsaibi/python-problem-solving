@@ -12,4 +12,3 @@ elif fuel<=0.1:
     print('E')
 else:
     print(f'{fuel*100}%')
-
