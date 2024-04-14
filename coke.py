@@ -6,3 +6,4 @@ while amount_due!=0:
         print('Amount due: ',amount_due)
         amount_inserted=int(input('Insert coin: '))
     amount_due-=amount_inserted
+print('Change owed: ',abs(amount_due))
