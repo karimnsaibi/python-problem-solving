@@ -19,5 +19,6 @@ fruits={'apple': 130,
         'tangerine': 50,
         'watermelon': 80}
 
-
-print(fruits[input('Input: ').lower()])
+fruit=input('Input: ')
+if fruit.lower() in fruits:
+    print(fruits[fruit.lower()])
