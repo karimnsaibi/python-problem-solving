@@ -19,7 +19,5 @@ fruits={'apple': 130,
         'tangerine': 50,
         'watermelon': 80}
 
-fruit=''
-while not fruit.lower() in fruits:
-    fruit=input('Input: ')
-print(fruits[fruit.lower()])
+
+print(fruits[input('Input: ').lower()])
