@@ -19,6 +19,8 @@ while True:
             year=date[date.find(',')+2:]
             month=date[months.index(date[:date.find(' ')])]
             day=date[date.find(' ')+1:date.find(',')]
-            print(f'{year:04}-{month:02}-{day:02}')
         else:
-            day
+            day=date[:date.find('/')]
+            month=date[date.find('/'):date.rfind('/')]
+            year=date[date.rfind('/'):]
+        print(f'{year:04}-{month:02}-{day:02}')
