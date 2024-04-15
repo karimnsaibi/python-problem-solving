@@ -14,6 +14,6 @@ months=[
 ]
 date=input('Date: ').strip()
 year=date[date.find(',')+2:]
-print(year)
-'''month=date[months.index(date[:date.find(' ')])]
-day=date[date.find(' ')+1:date.find(',')]'''
+month=date[months.index(date[:date.find(' ')])]
+print(month)
+'''day=date[date.find(' ')+1:date.find(',')]'''
