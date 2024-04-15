@@ -12,7 +12,7 @@ food={
 total=0.0
 while True:
     try:
-        total+=food[input('Item: ')]
+        total+=food[input('Item: ').title()]
         print(f'Total: {total}')
     except:
         pass
