@@ -13,7 +13,7 @@ total=0.0
 while True:
     try:
         total+=food[input('Item: ').title()]
-        print(f'Total: {total}')
+        print(f'Total: ${total}')
     except EOFError:
         break
     except:
