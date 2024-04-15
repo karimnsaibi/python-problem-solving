@@ -1,6 +1,7 @@
 def get_fuel():
     while True:
         try:
+            a,b = int(split(input('Fraction: '),'/'))
             return float(eval(input('Fraction: ')))
         except (ValueError, ZeroDivisionError):
             pass
