@@ -14,5 +14,7 @@ while True:
     try:
         total+=food[input('Item: ').title()]
         print(f'Total: {total}')
+    except EOFError:
+        break
     except:
         pass
