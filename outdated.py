@@ -14,4 +14,6 @@ months=[
 ]
 while True:
     try:
-        date=input('Date')
+        date=input('Date: ')
+        if any(month in date for month in months):
+            
