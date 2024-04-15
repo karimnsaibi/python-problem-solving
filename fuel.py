@@ -3,7 +3,7 @@ def get_fuel():
         try:
             x,y = input('Fraction: ').split('/')
             return int(x)/int(y)
-        except (ValueError, ZeroDivisionError, x>y):
+        except (ValueError, ZeroDivisionError, int(x)>int(y)):
             pass
 
 fuel=get_fuel()
