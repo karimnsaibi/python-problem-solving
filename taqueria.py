@@ -16,5 +16,3 @@ while True:
         print(f'Total: {total}')
     except:
         pass
-    except EOFError:
-        pass
