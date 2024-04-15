@@ -2,7 +2,7 @@ def get_fuel():
     while True:
         try:
             x,y = input('Fraction: ').split('/')
-            if x<y: raise ValueError('aaa')
+            if int(x)<int(y): raise ValueError('aaa')
             return int(x)/int(y)
         except (ValueError, ZeroDivisionError):
             pass
