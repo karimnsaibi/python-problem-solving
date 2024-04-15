@@ -2,7 +2,7 @@ def get_fuel():
     while True:
         try:
             a,b = input('Fraction: ').split('/')
-            return int(int(a)/int(b))
+            return int(a)/int(b)
         except (ValueError, ZeroDivisionError):
             pass
 
@@ -12,4 +12,4 @@ if fuel>=0.99:
 elif fuel<=0.1:
     print('E')
 else:
-    print(f'{fuel*100}%')
+    print(f'{int(fuel*100)}%')
