@@ -13,7 +13,6 @@ months=[
     "December"
 ]
 date=input('Date: ').strip()
-'''year=date[date.find(',')+2:]'''
+year=date[date.find(',')+2:]
 month=months.index(date[:date.find(' ')])+1
-print(month)
-'''day=date[date.find(' ')+1:date.find(',')]
+day=date[date.find(' ')+1:date.find(',')]
