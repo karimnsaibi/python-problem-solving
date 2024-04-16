@@ -26,5 +26,6 @@ while True:
             day=date[date.find('/')+1:date.rfind('/')]
             year=date[date.rfind('/')+1:]
         print(f'{int(year):04}-{int(month):02}-{int(day):02}')
+        break
     except:
         pass
