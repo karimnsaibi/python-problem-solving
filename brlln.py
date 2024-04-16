@@ -13,6 +13,3 @@ months=[
     "December"
 ]
 date=input('Date: ').strip()
-month=date[:date.find('/')]
-'''month=date[date.find('/'):date.rfind('/')]
-year=date[date.rfind('/'):]'''
