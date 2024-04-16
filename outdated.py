@@ -14,7 +14,7 @@ months=[
 ]
 while True:
     try:
-        date=input('Date: ').strip()
+        date=input('Date: ').strip().capitalize()
         if any(month in date for month in months):
             date=input('Date: ').strip()
             year=date[date.find(',')+2:]
