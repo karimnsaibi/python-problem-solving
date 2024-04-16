@@ -25,9 +25,9 @@ while True:
             year=date[date.rfind('/')+1:]
         if int(day)<32 and int(month)<13:
             print(f'{int(year):04}-{int(month):02}-{int(day):02}')
+            break
         else:
-            pass
-        break
+            raise ValueError
     except:
         pass
 
