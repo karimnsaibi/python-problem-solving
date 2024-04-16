@@ -16,7 +16,6 @@ while True:
     try:
         date=input('Date: ').strip().capitalize()
         if any(month in date for month in months):
-            date=input('Date: ').strip()
             year=date[date.find(',')+2:]
             month=months.index(date[:date.find(' ')])+1
             day=date[date.find(' ')+1:date.find(',')]
@@ -29,3 +28,4 @@ while True:
         break
     except:
         pass
+
