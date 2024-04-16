@@ -16,9 +16,10 @@ while True:
     try:
         date=input('Date: ').strip()
         if any(month in date for month in months):
-            year=date[date.find(',')+2:]
-            month=date[months.index(date[:date.find(' ')])]
-            day=date[date.find(' ')+1:date.find(',')]
+            date=input('Date: ').strip()
+year=date[date.find(',')+2:]
+month=months.index(date[:date.find(' ')])+1
+day=date[date.find(' ')+1:date.find(',')]
         else:
             day=date[:date.find('/')]
             month=date[date.find('/'):date.rfind('/')]
