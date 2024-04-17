@@ -1,4 +1,7 @@
-list=()
+list=[]
 while True
     try:
-        list
+        list.append(input('').upper)
+    except EOFError:
+        break
+    
