@@ -8,5 +8,6 @@ while True:
             list[item]=1
     except EOFError:
         break
-for key,values in list.items():
-    print(values,key)
+'''for key,values in list.items():
+    print(values,key)'''
+print(list)
