@@ -1,5 +1,5 @@
 list={}
-while True
+while True:
     try:
         item=input('').upper
         if item in list:
@@ -8,5 +8,5 @@ while True
             list[item]=1
     except EOFError:
         break
-for _ in list:
-    print
+for key,values in list.items():
+    print(values,key)
