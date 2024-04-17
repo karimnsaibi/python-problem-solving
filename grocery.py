@@ -1,7 +1,12 @@
-list=[]
+list={}
 while True
     try:
-        list.append(input('').upper)
+        item=input('').upper
+        if item in list:
+            list[item]+=1
+        else:
+            list[item]=1
     except EOFError:
         break
-    
+for _ in list:
+    print
