@@ -15,4 +15,10 @@ n=prompt('Level: ')
 num=randint(1,n)
 while True:
     guess=prompt('Guess: ')
-    match guess:
+    if guess<n:
+        print('Too small!')
+    elif guess>n:
+        print('Too large!')
+    else:
+        print('Just right!')
+        break
