@@ -2,7 +2,7 @@ import random
 
 
 def main():
-    print(get_level())
+    print(generate_integer())
 
 def get_level():
     while True:
