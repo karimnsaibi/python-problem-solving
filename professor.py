@@ -7,17 +7,20 @@ def main():
     for _ in range(10):
         x=generate_integer(level)
         y=generate_integer(level)
-        
-        for _ in range(3):
+        z=True
+        for i in range(3):
             try:
                 result=int(input(f'{x} +  {y} = '))
                 if result == x + y:
                     score+=1
+                    z=False
                     break
                 else:
                     raise ValueError
             except:
                 print('EEE')
+        if z:
+            print(f'{x} + {y} = {x+y}')
 
 def get_level():
     while True:
