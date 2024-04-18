@@ -8,7 +8,10 @@ print(figlet.renderText('hello'))
 if len(sys.argv)==0:
     figlet.setFont(font=choice(fonts))
 elif len(sys.argv)==2:
-    figlet.setFont(font=sys.argv[1])
+    try:
+        figlet.setFont(font=sys.argv[1])
+    except not (sys.argv[0] in('-f','--font') and sys.argv[1] in fonts):
+        sys.exit('')
 else:
-    
+
 
