@@ -9,4 +9,4 @@ while True:
     except EOFError:
         break
 
-print(f'Adieu, adieu, to {p.join(names)}')
+print(f'\nAdieu, adieu, to {p.join(names)}')
