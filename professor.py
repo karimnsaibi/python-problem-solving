@@ -2,8 +2,7 @@ import random
 
 
 def main():
-    ...
-
+    print(get_level())
 
 def get_level():
     while True:
