@@ -10,7 +10,7 @@ elif not sys.argv[1].isdigit():
 try:
     response=requests.get("https://api.coindesk.com/v1/bpi/currentprice.json")
     info=json.dumps(response.json(), indent=2)
-    print(info)
+    print(type(info))
     #price=info["bpi"]["USD"]["rate_float"]
 except requests.RequestException:
     print('error')
