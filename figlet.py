@@ -12,7 +12,7 @@ elif len(sys.argv)==3:
     try:
         figlet.setFont(font=sys.argv[2])
         print(figlet.renderText(input('Input: ')))
-    except not (sys.argv[1] in('-f','--font') and sys.argv[2] in fonts):
+    except not sys.argv[1] in ('-f','--font') or sys.argv[2] in fonts:
         sys.exit('Incompatible arguments')
     except:
         sys.exit('Incompatible arguments')
