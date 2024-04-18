@@ -10,7 +10,7 @@ def main():
         z=True
         for i in range(3):
             try:
-                result=int(input(f'{x} +  {y} = '))
+                result=int(input(f'{x} + {y} = '))
                 if result == x + y:
                     score+=1
                     z=False
@@ -21,6 +21,7 @@ def main():
                 print('EEE')
         if z:
             print(f'{x} + {y} = {x+y}')
+        print(f'Score: {score}')
 
 def get_level():
     while True:
