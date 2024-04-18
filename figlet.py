@@ -2,5 +2,5 @@ from pyfiglet import Figlet
 
 figlet = Figlet()
 figlet.getFonts()
-figlet.setFont(font='3-d')
+figlet.setFont(font='big')
 print(figlet.renderText('hello'))
