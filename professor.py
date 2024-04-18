@@ -21,7 +21,7 @@ def main():
                 print('EEE')
         if z:
             print(f'{x} + {y} = {x+y}')
-        print(f'Score: {score}')
+    print(f'Score: {score}')
 
 def get_level():
     while True:
