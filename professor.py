@@ -20,7 +20,7 @@ def generate_integer(level):
     if not level in(1,2,3):
         raise ValueError
     else:
-        return random.randint()
+        return random.randint(10**(level-1),(10**level)-1)
 
 
 if __name__ == "__main__":
