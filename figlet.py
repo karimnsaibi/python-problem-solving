@@ -7,6 +7,7 @@ fonts=figlet.getFonts()
 
 if len(sys.argv)==1:
     figlet.setFont(font=choice(fonts))
+    print(figlet.renderText(input('Input: ')))
 elif len(sys.argv)==2:
     try:
         figlet.setFont(font=sys.argv[1])
