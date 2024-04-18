@@ -8,5 +8,6 @@ while True:
             list[item]=1
     except EOFError:
         break
+dict(sorted(list.items()))
 for key,values in list.items():
     print(values,key)
