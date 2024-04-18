@@ -1,3 +1,5 @@
 from emoji import *
 
-print(emojize(f'Python is :{input('Input: ')}:',language='alias'))
+input('Input: ')
+emoji=input[input.find(':'):input.rfind(':')]
+print(emojize(f'Python is :{}:',language='alias'))
