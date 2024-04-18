@@ -1,4 +1,6 @@
 from emoji import *
 try:
-    print(emoji.emojize(f'Python is :{input('Input: ')}:'))
+    input=input('Input: ')
+    print(emoji.emojize(f'Python is :{input}:'))
 except:
+    print(emoji.emojize(f'Python is :{input}:', language='alias'))
