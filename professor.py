@@ -3,6 +3,7 @@ import random
 
 def main():
     for _ in range(10):
+        
 
 def get_level():
     while True:
