@@ -7,6 +7,7 @@ def main():
     for _ in range(10):
         x=generate_integer(level)
         y=generate_integer(level)
+        
         for _ in range(3):
             try:
                 result=int(input(f'{x} +  {y} = '))
