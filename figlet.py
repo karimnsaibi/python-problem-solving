@@ -5,7 +5,7 @@ from random import *
 figlet = Figlet()
 fonts=figlet.getFonts()
 
-print(sys.argv[1])
+print(sys.argv[1] in ('-f','--font'))
 
 if len(sys.argv)==1:
     figlet.setFont(font=choice(fonts))
