@@ -3,5 +3,7 @@ import sys
 
 figlet = Figlet()
 figlet.getFonts()
-figlet.setFont(font='big')
 print(figlet.renderText('hello'))
+if len(sys.argv)==0:
+    figlet.setFont(font='big')
+
