@@ -12,3 +12,6 @@ def test_alpha():
 
 def test_alnum():
     assert is_valid('ab53c!')==False
+
+def test_zero():
+    assert is_valid('ab03cs')==False
