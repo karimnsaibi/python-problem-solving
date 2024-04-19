@@ -4,7 +4,7 @@ import sys
 
 if len(sys.argv)==1:
     sys.exit('Missing command-line argument')
-elif not sys.argv[1].isdecimal():
+elif not sys.argv[1].isnumeric():
     sys.exit('Command-line argument is not a number')
 
 try:
