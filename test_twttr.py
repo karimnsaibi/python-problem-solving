@@ -1,7 +1,7 @@
 from twttr import shorten
 
 def test_lowerCase():
-    assert shorten('come along')=='cm alng'
+    assert shorten('come along')=='cm lng'
 
 def test_upperCase():
     assert shorten('GO ON!')=='G N!'
