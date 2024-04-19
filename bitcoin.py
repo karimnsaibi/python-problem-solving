@@ -2,9 +2,16 @@ import json
 import requests
 import sys
 
+def is_float(string):
+    try:
+        float(string)
+        return True
+    except ValueError:
+        return False
+
 if len(sys.argv)==1:
     sys.exit('Missing command-line argument')
-elif not sys.argv[1].isnumeric():
+elif not is_float(sys.argv[1]):
     sys.exit('Command-line argument is not a number')
 
 try:
