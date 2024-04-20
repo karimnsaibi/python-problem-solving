@@ -5,7 +5,7 @@ def is_valid(s):
         return False
     if not s.isalnum():
         return False
-    if s[-1].isdigit():
+    if not end_number(s):
         return False
     if '0' in s[:-1]:
         return False
@@ -14,7 +14,7 @@ def is_valid(s):
 def end_number(str):
     for i in len(str):
         if str[i].isdigit(): return str[i:].isdigit()
-    return 
+    return True
 
 def main():
     plate = input("Enter the vanity plate: ")
