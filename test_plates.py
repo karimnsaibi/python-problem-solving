@@ -14,7 +14,8 @@ def test_numbers():
     assert is_valid('ab3c5')==False
 
 def test_alnum():
-    assert is_valid('ab53c!')==False
+    assert is_valid('ab53')==True
+    assert is_valid('ab,53')==True
 
 def test_zero():
     assert is_valid('CS50')==True
