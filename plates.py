@@ -14,6 +14,7 @@ def main():
                 print("Valid")
             else:
                 print("Invalid")
+            break
         except EOFError:
             break
 
