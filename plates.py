@@ -7,16 +7,11 @@ def numbers_check(str):
     return True
 
 def main():
-    while True:
-        try:
-            plate = input("Enter the vanity plate: ")
-            if is_valid(plate):
-                print("Valid")
-            else:
-                print("Invalid")
-            break
-        except EOFError:
-            break
+    plate = input("Enter the vanity plate: ")
+    if is_valid(plate):
+        print("Valid")
+    else:
+        print("Invalid")
 
 if __name__ == "__main__":
     main()
