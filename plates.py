@@ -7,11 +7,15 @@ def number(str):
     return True
 
 def main():
-    plate = input("Enter the vanity plate: ")
-    if is_valid(plate):
-        print("Valid")
-    else:
-        print("Invalid")
+    while True:
+        try:
+            plate = input("Enter the vanity plate: ")
+            if is_valid(plate):
+                print("Valid")
+            else:
+                print("Invalid")
+        except EOFError:
+            break
 
 if __name__ == "__main__":
     main()
