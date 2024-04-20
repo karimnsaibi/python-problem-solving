@@ -12,10 +12,8 @@ def main():
             plate = input("Enter the vanity plate: ")
             if is_valid(plate):
                 print("Valid")
-                break
             else:
                 print("Invalid")
-                break
         except EOFError:
             break
 
