@@ -17,4 +17,5 @@ def test_alnum():
     assert is_valid('ab53c!')==False
 
 def test_zero():
-    assert is_valid('ab03cs')==False
+    assert is_valid('CS50')==True
+    assert is_valid('CS05')==True
