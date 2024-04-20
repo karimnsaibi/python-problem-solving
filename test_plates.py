@@ -4,7 +4,7 @@ def test_len():
     assert is_valid('a')==False
     assert is_valid('aaaaaaaaaaaaaaaaaaaa')==False
 
-def test_2alpha():
+def test_alpha():
     assert is_valid('52dfg')==False
 
 def test_alpha():
