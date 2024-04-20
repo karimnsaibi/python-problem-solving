@@ -1,13 +1,5 @@
-def is_valid(s):
-    if len(s) < 2 or len(s) > 6:
-        return False
-    if not s[:2].isalpha():
-        return False
-    if not s.isalnum():
-        return False
-    if not number(s):
-        return False
-    return True
+def is_valid(s:str):
+    return (len(s) < 2 or len(s) > 6) and s[:2].isalpha() and s.isalnum() and number(s)
 
 def number(str):
     for i in len(str):
