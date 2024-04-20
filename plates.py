@@ -11,6 +11,11 @@ def is_valid(s):
         return False
     return True
 
+def end_number(str):
+    for i in len(str):
+        if str[i].isdigit(): return str[i:].isdigit()
+    return 
+
 def main():
     plate = input("Enter the vanity plate: ")
     if is_valid(plate):
