@@ -1,5 +1,5 @@
 def is_valid(s:str):
-    return (len(s) < 2 or len(s) > 6) and s[:2].isalpha() and s.isalnum() and number(s)
+    return (1<len(s)<7) and s[:2].isalpha() and s.isalnum() and number(s)
 
 def number(str):
     for i in len(str):
