@@ -1,4 +1,4 @@
-def is_valid(s):
+def is_valid(s:str):
     return 1<len(s)<7 and s[:2].isalpha() and s.isalnum() and numbers_check(s)
 
 def numbers_check(str):

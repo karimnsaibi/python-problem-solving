@@ -7,8 +7,9 @@ def test_len():
 def test_alpha():
     assert is_valid('52dfg')==False
 
-def test_alpha():
-    assert is_valid('ab523')==False
+def test_numbers():
+    assert is_valid('ab523c')==False
+    assert is_valid('ab3c5')==False
 
 def test_alnum():
     assert is_valid('ab53c!')==False
