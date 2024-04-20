@@ -18,4 +18,4 @@ def test_alnum():
 
 def test_zero():
     assert is_valid('CS50')==True
-    assert is_valid('CS05')==True
+    assert is_valid('CS05')==False
