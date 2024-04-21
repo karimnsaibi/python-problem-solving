@@ -7,10 +7,25 @@ def get_fuel():
         except (ValueError, ZeroDivisionError):
             pass
 
-fuel=get_fuel()
-if fuel>=0.99:
-    print('F')
-elif fuel<=0.1:
-    print('E')
-else:
-    print(f'{int(round(fuel*100,0))}%')
+
+
+def main():
+    fuel=get_fuel()
+    if fuel>=0.99:
+        print('F')
+    elif fuel<=0.1:
+        print('E')
+    else:
+        print(f'{int(round(fuel*100,0))}%')
+
+
+def convert(fraction):
+    ...
+
+
+def gauge(percentage):
+    ...
+
+
+if __name__ == "__main__":
+    main()
