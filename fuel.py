@@ -1,11 +1,7 @@
 def get_fuel():
     while True:
         try:
-            x,y = input('Fraction: ').split('/')
-            if int(x)>int(y): raise ValueError()
-            return int(x)/int(y)
-        except (ValueError, ZeroDivisionError):
-            pass
+            x,y = input('Fraction: ')
 
 
 
@@ -20,7 +16,12 @@ def main():
 
 
 def convert(fraction):
-    
+    try:
+        x,y=fraction.split('/')
+        if int(x)>int(y): raise ValueError()
+        return int(x)/int(y)
+    except (ValueError, ZeroDivisionError):
+        pass
 
 
 def gauge(percentage):
