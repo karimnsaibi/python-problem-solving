@@ -1,19 +1,5 @@
-def get_fuel():
-    while True:
-        try:
-            x,y = input('Fraction: ')
-
-
-
 def main():
-    fuel=get_fuel()
-    if fuel>=0.99:
-        print('F')
-    elif fuel<=0.1:
-        print('E')
-    else:
-        print(f'{int()}%')
-
+    gauge(convert(input('Fuel: ')))
 
 def convert(fraction):
     try:
@@ -24,8 +10,13 @@ def convert(fraction):
         pass
 
 
-def gauge(percentage):
-    ...
+def gauge(fuel):
+    if fuel>=0.99:
+        print('F')
+    elif fuel<=0.1:
+        print('E')
+    else:
+        print(f'{int(fuel)}%')
 
 
 if __name__ == "__main__":
