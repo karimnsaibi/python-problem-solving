@@ -1,22 +1,20 @@
 def main():
-    gauge(convert(input('Fuel: ')))
+    print(gauge(convert(input('Fuel: '))))
 
 def convert(fraction):
-    try:
-        x,y=fraction.split('/')
-        if int(x)>int(y): raise ValueError()
-        return round(int(x)/int(y)*100,0)
-    except (ValueError, ZeroDivisionError):
-        pass
+    x,y=fraction.split('/')
+    if int(x)>int(y): raise ValueError
+    elif int(y)==0: raise ZeroDivisionError
+    return round(int(x)/int(y)*100,0)
 
 
 def gauge(fuel):
     if fuel>=0.99:
-        print('F')
+        return 'F'
     elif fuel<=0.1:
-        print('E')
+        return 'E'
     else:
-        print(f'{int(fuel)}%')
+        return f'{int(fuel)}%'
 
 
 if __name__ == "__main__":
