@@ -12,14 +12,14 @@ def main():
     elif fuel<=0.1:
         print('E')
     else:
-        print(f'{int(round(fuel*100,0))}%')
+        print(f'{int()}%')
 
 
 def convert(fraction):
     try:
         x,y=fraction.split('/')
         if int(x)>int(y): raise ValueError()
-        return int(x)/int(y)
+        return round(int(x)/int(y)*100,0)
     except (ValueError, ZeroDivisionError):
         pass
 
