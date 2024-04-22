@@ -1,12 +1,16 @@
 def main():
-    print(gauge(convert(input('Fuel: '))))
+    while True:
+        try:
+            print(gauge(convert(input('Fuel: '))))
+            break
+        except(ValueError, ZeroDivisionError):
+            pass
 
 def convert(fraction):
     x,y=fraction.split('/')
     if int(x)>int(y): raise ValueError
     elif int(y)==0: raise ZeroDivisionError
     return round(int(x)/int(y)*100,0)
-
 
 def gauge(fuel):
     if fuel>=99:
