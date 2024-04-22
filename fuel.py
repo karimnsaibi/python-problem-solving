@@ -8,7 +8,8 @@ def main():
 
 def convert(fraction):
     x,y=fraction.split('/')
-    if int(y)==0: raise ZeroDivisionError
+    if not(x.isdigit() and y.isdigit()): raise ValueError
+    elif int(y)==0: raise ZeroDivisionError
     elif int(x)>int(y): raise ValueError
     return int(round(int(x)/int(y)*100,0))
 
