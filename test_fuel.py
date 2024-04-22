@@ -2,6 +2,7 @@ from fuel import convert, gauge
 import pytest
 
 def test_convert():
+    assert convert('3/4') == 75
     with pytest.raises(ZeroDivisionError):
         convert('5/0')
     with pytest.raises(ValueError):
