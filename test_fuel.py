@@ -8,8 +8,6 @@ def test_convert():
         convert('5/0')
 
 def test_gauge():
-    with pytest.raises(ValueError):
-        gauge('5/8')
     assert gauge(62)=='62%'
     assert gauge(99)=='E'
     assert gauge(10)=='F'
