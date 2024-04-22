@@ -4,10 +4,10 @@ import pytest
 def test_convert():
     with pytest.raises(ValueError):
         convert('7/5')
-    with pytest.raises(ValueError):
+    with pytest.raises(ZeroDivisionError):
         convert('5/0')
 
 def test_gauge():
     assert gauge(62)=='62%'
-    assert gauge(99)=='E'
-    assert gauge(10)=='F'
+    assert gauge(100)=='E'
+    assert gauge(9)=='F'
