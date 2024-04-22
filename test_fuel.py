@@ -2,10 +2,10 @@ from fuel import convert, gauge
 import pytest
 
 def test_convert():
-    with pytest.raises(ValueError):
-        convert('7/5')
     with pytest.raises(ZeroDivisionError):
         convert('5/0')
+    with pytest.raises(ValueError):
+        convert('7/5')
 
 def test_gauge():
     assert gauge(62)=='62%'
