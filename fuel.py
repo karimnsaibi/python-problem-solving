@@ -5,7 +5,8 @@ def convert(fraction):
     x,y=fraction.split('/')
     if int(x)>int(y): raise ValueError
     elif int(y)==0: raise ZeroDivisionError
-    return round(int(x)/int(y)*100,0)
+    print(round(int(x)/int(y),0))
+    return round(int(x)/int(y),0)
 
 
 def gauge(fuel):
@@ -14,7 +15,7 @@ def gauge(fuel):
     elif fuel<=0.1:
         return 'E'
     else:
-        return f'{int(fuel)}%'
+        return f'{int(fuel*100)}%'
 
 
 if __name__ == "__main__":
