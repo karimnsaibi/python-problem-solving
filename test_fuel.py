@@ -9,5 +9,5 @@ def test_convert():
 
 def test_gauge():
     assert gauge(62)=='62%'
-    assert gauge(100)=='E'
-    assert gauge(9)=='F'
+    assert gauge(99)=='F'
+    assert gauge(9)=='E'
