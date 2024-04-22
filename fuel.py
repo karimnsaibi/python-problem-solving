@@ -16,7 +16,7 @@ def convert(fraction):
 def gauge(fuel):
     if fuel>=99:
         return 'F'
-    elif fuel<=10:
+    elif fuel<=1:
         return 'E'
     else:
         return f'{int(fuel)}%'
