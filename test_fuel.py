@@ -4,7 +4,7 @@ import pytest
 def test_convert():
     with pytest.raises(ValueError):
         convert('7/5')
-    with pytest.raises(ZeroDivisionError):
+    with pytest.raises(ValueError):
         convert('5/0')
 
 def test_gauge():
