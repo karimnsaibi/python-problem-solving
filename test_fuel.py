@@ -8,6 +8,10 @@ def test_convert():
         convert('7/5')
     with pytest.raises(ValueError):
         convert('cat/dog')
+    with pytest.raises(ValueError):
+        convert('cat/5')
+    with pytest.raises(ValueError):
+        convert('5/dog')
 
 def test_gauge():
     assert gauge(62)=='62%'
