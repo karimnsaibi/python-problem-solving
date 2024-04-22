@@ -11,7 +11,7 @@ def convert(fraction):
     if not(x.isdigit() and y.isdigit()): raise ValueError
     elif int(y)==0: raise ZeroDivisionError
     elif int(x)>int(y): raise ValueError
-    return int(round(int(x)/int(y)*100,0))
+    else: return int(round(int(x)/int(y)*100,0))
 
 def gauge(fuel):
     if fuel>=99:
