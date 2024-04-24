@@ -10,6 +10,7 @@ elif not sys.argv[1].endswith('.py'):
 try:
     with open(sys.argv[1],'r') as file:
         lines=file.readlines()
-    print(lines)
+    for line in lines:
+        
 except FileNotFoundError:
     sys.exit('Python file not found')
