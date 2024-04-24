@@ -10,7 +10,8 @@ elif not sys.argv[1].endswith('.py'):
 try:
     with open(sys.argv[1],'r') as file:
         lines=file.readlines()
+    new_lines=[]
     for line in lines:
-        
+        if line.startswith('#')
 except FileNotFoundError:
     sys.exit('Python file not found')
