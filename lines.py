@@ -12,6 +12,9 @@ try:
         lines=file.readlines()
     new_lines=[]
     for line in lines:
-        if line.startswith('#')
+        if not (line.rstrip().startswith('#') or line.rstrip()==''):
+            new_lines.append(line)
+    with open(sys.argv[1],'w') as file:
+        
 except FileNotFoundError:
     sys.exit('Python file not found')
