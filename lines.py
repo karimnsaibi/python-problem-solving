@@ -13,7 +13,7 @@ try:
     new_lines=''
     counter=0
     for line in lines:
-        if not (line.rstrip().startswith('#') or line.rstrip()==''):
+        if not (line.strip().rstrip().startswith('#') or line.rstrip()==''):
             new_lines+=line
             counter+=1
     with open(sys.argv[1],'w') as file:
