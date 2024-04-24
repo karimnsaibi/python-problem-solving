@@ -8,7 +8,7 @@ elif not sys.argv[1].endswith('.py'):
     sys.exit('Not a python file')
 
 try:
-    with open(sys.argv,'r') as file:
+    with open(sys.argv[1],'r') as file:
         lines=file.readlines()
     print(lines)
 except FileNotFoundError:
