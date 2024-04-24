@@ -9,5 +9,6 @@ elif sys.argv[1].endswith('.py'):
 
 try:
     with open(sys.argv,'r') as file:
+        
 except FileNotFoundError:
     sys.exit('Python file not found')
