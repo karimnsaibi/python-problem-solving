@@ -7,13 +7,15 @@ elif len(sys.argv)<2:
 elif not sys.argv[1].endswith('.py'):
     sys.exit('Not a python file')
 
+full_strip=lambda line: line.strip().rstrip()
+
 try:
     with open(sys.argv[1],'r') as file:
         lines=file.readlines()
     new_lines=''
     counter=0
     for line in lines:
-        if not (line.strip().rstrip().startswith('#') or line.rstrip()==''):
+        if not (full_strip(line).startswith('#') or full_strip(line)==''):
             new_lines+=line
             counter+=1
     with open(sys.argv[1],'w') as file:
