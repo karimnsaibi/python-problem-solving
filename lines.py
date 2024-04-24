@@ -10,11 +10,11 @@ elif not sys.argv[1].endswith('.py'):
 try:
     with open(sys.argv[1],'r') as file:
         lines=file.readlines()
-    new_lines=[]
+    new_lines=''
     for line in lines:
         if not (line.rstrip().startswith('#') or line.rstrip()==''):
-            new_lines.append(line)
+            new_lines+=line
     with open(sys.argv[1],'w') as file:
-        
+        file.write(new_lines)
 except FileNotFoundError:
     sys.exit('Python file not found')
