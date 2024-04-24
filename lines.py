@@ -18,6 +18,6 @@ try:
             counter+=1
     with open(sys.argv[1],'w') as file:
         file.write(new_lines)
-    print(counter)
+    print(counter,end='')
 except FileNotFoundError:
     sys.exit('Python file not found')
