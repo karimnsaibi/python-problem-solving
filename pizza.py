@@ -12,4 +12,5 @@ elif not sys.argv[1].endswith('.csv'):
 with open(sys.argv[1]) as file:
     #header=line.rstrip().split(",")
     #print(tabulate(csv.DictReader(file), headers, tablefmt="grid"))
-    print(csv.DictReader(file))
+    d=csv.DictReader(file)
+    print(d)
