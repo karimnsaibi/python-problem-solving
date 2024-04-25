@@ -14,6 +14,6 @@ with open(sys.argv[1]) as file:
     reader=csv.DictReader(file)
     for row in reader:
         header=list(row.keys())
-        print(row)
+        print(type(row))
         #pizzas.append({header[i]: row[header[i]] for i in header})
     print(pizzas)
