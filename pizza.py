@@ -15,5 +15,4 @@ with open(sys.argv[1]) as file:
     for row in reader:
         header=list(row.keys())
         pizzas.append({i: row[i] for i in header})
-    for pizza in pizzas:
-        print(pizza)
+    print(type(pizzas))
