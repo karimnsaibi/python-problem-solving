@@ -9,5 +9,9 @@ elif len(sys.argv)<2:
 elif not sys.argv[1].endswith('.csv'):
     sys.exit('Not a CSV file')
 
+pizzas=[]
+
 with open(sys.argv[1]) as file:
-    print(tabulate(csv.DictReader(file)))
+    reader=csv.DictReader(file)
+    for row in reader:
+        pizzas.append({"Sicilian Pizza": row["Sicilian Pizza"], "Small": row["Small"], "Large": row["Large"]})
