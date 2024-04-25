@@ -13,6 +13,5 @@ pizzas=[]
 with open(sys.argv[1]) as file:
     reader=csv.DictReader(file)
     for row in reader:
-        header=list(row.keys())
-        pizzas.append({i: row[i] for i in header})
-    print(tabulate(pizzas, header, tablefmt="grid"))
+        pizzas.append({i: row[i] for i in row.keys()})
+    print(tabulate(pizzas, headers="keys", tablefmt="grid"))
