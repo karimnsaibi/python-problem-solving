@@ -12,7 +12,6 @@ elif not sys.argv[1].endswith('.csv'):
 pizzas=[]
 with open(sys.argv[1]) as file:
     reader=csv.DictReader(file)
-    print(type(reader))
     for row in reader:
         #pizzas.append({"name": row["name"], "home": row["home"]})
         print(row)
