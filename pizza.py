@@ -10,4 +10,4 @@ elif not sys.argv[1].endswith('.csv'):
     sys.exit('Not a CSV file')
 
 with open(sys.argv[1]) as file:
-    print(tabulate(csv.DictReader(file)))
+    print(tabulate(csv.DictReader(file), headers, tablefmt="grid"))
