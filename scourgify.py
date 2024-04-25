@@ -11,10 +11,8 @@ elif not sys.argv[1].endswith('.csv'):
 lines=[]
 with open(sys.argv[1]) as file:
     reader=csv.DictReader(file)
-    header=file.readline()
-    print(header)
     for row in reader:
         first,last=row['name'].split(', ')
-        with open("after.csv", "a") as file2:
+        with open(sys.argv[2], "a") as file2:
             writer=csv.DictWriter(file2, fieldnames=['first', 'last', 'house'])
             writer.writerow({"first": first, 'last':last, 'house':row['house']})
