@@ -12,7 +12,7 @@ lines=[]
 with open(sys.argv[1]) as file:
     reader=csv.DictReader(file)
     with open(sys.argv[2], "w") as file2:
-        file2.write('first,last,house')
+        file2.write('first,last,house\n')
     for row in reader:
         first,last=row['name'].split(', ')
         with open(sys.argv[2], "a") as file2:
