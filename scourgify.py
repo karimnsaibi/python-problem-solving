@@ -15,8 +15,6 @@ with open(sys.argv[1]) as file:
         file2.write('first,last,house\n')
     for row in reader:
         first,last=row['name'].split(', ')
-        first='"'+first+'"'
-        last='"'+last+'"'
         print(first)
         with open(sys.argv[2], "a") as file2:
             writer=csv.DictWriter(file2, fieldnames=['first', 'last', 'house'])
