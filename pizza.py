@@ -10,5 +10,6 @@ elif not sys.argv[1].endswith('.csv'):
     sys.exit('Not a CSV file')
 
 with open(sys.argv[1]) as file:
-    header=line.rstrip().split(",")
-    print(tabulate(csv.DictReader(file), headers, tablefmt="grid"))
+    #header=line.rstrip().split(",")
+    #print(tabulate(csv.DictReader(file), headers, tablefmt="grid"))
+    print(csv.DictReader(file))
