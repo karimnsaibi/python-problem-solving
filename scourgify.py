@@ -16,4 +16,3 @@ with open(sys.argv[1]) as file:
         with open("after.csv", "a") as file2:
             writer=csv.DictWriter(file2, fieldnames=['first', 'last', 'house'])
             writer.writerow({"first": first, 'last':last, 'house':row['house']})
-        #lines.append({'first':first, 'last':last, 'house':row['house']})
