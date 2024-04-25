@@ -13,5 +13,8 @@ with open(sys.argv[1]) as file:
     reader=csv.DictReader(file)
     for row in reader:
         first,last=row['name'].split(', ')
-        lines.append({'first':first, 'last':last, 'house':row['house']})
-    
+        with open("after.csv", "a") as file2:
+            writer = csv.DictWriter(file2)
+            writer.writerow({"first": first, 'last':last, "home": home})
+        lines.append({'first':first, 'last':last,})
+
