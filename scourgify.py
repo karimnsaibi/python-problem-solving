@@ -8,7 +8,11 @@ elif len(sys.argv)<2:
 elif not sys.argv[1].endswith('.csv'):
     sys.exit('Not a CSV file')
 
+lines=[]
 with open(sys.argv[1]) as file:
     reader=csv.DictReader(file)
     for row in reader:
-        print(type(row))
+        first,last=row['name'].split(' ')
+        lines.append({i: row[i] for i in row.keys()})
+    for i in lines:
+        print(i)
