@@ -14,5 +14,4 @@ with open(sys.argv[1]) as file:
     for row in reader:
         first,last=row['name'].split(', ')
         lines.append({'first':first, 'last':last, 'house':row['house']})
-    for i in lines:
-        print(i)
+    
