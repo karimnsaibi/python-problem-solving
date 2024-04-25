@@ -17,4 +17,4 @@ with open(sys.argv[1]) as file:
         first,last=row['name'].split(', ')
         with open(sys.argv[2], "a") as file2:
             writer=csv.DictWriter(file2, fieldnames=['first', 'last', 'house'])
-            writer.writerow({"first": first, 'last':last, 'house':row['house']})
+            writer.writerow({"first": '"'+first+'"', 'last':'"'+last+'"', 'house':row['house']})
