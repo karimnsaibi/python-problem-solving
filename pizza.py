@@ -16,4 +16,4 @@ with open(sys.argv[1]) as file:
         header=list(row.keys())
         pizzas.append({i: row[i] for i in header})
     print(header)
-    #print(tabulate(pizzas, header, tablefmt="grid"))
+    print(tabulate(pizzas, headers, tablefmt="grid"))
