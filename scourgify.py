@@ -8,3 +8,7 @@ elif len(sys.argv)<3:
 elif not sys.argv[1].endswith('.csv'):
     sys.exit('Not a CSV file')
 
+with open(sys.argv[1]) as file:
+    reader=csv.DictReader(file)
+    for row in reader:
+        print(row)
