@@ -1,7 +1,7 @@
 def main():
     test_square()
 
-def square(x): return x+x
+def square(x): return x*x
 
 def test_square():
     try:
