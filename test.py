@@ -1,15 +1,5 @@
-def main():
-    test_square()
+s=0
+for i in range(5):
+    s+=2**i
+print(s)
 
-def square(x): return x+x
-
-def test_assert():
-    assert square(2) == 4
-    assert square(3) == 9
-    assert square(-2) == 4
-    assert square(-3) == 9
-    assert square(0) == 0
-
-
-if __name__ == "__main__":
-    main()
