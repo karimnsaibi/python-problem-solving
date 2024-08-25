@@ -3,3 +3,5 @@ def bin2dec(n):
 
 print(bin2dec('1100'))
 
+def ascii2phrase(n):
+    
