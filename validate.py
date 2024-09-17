@@ -1,6 +1,8 @@
+import re
+
 email = input("What's your email? ").strip()
 
-if "@" in email:
+while not re.search(".+@.+", email):
     print("Valid")
 else:
     print("Invalid")
