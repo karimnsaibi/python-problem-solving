@@ -3,6 +3,6 @@ import re
 email = input("What's your email? ").strip()
 
 while not re.search(".+@.+", email):
-    print("Valid")
+    email = input("What's your email? ").strip()
 else:
-    print("Invalid")
+    print("valid")
