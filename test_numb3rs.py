@@ -11,7 +11,7 @@ def test_invalid_ips():
     assert validate("256.256.256.256") == False
     assert validate("192.168.1") == False
     assert validate("1234.5.6.7") == False
-    assert validate("1.2.3.256") == Fals
+    assert validate("1.2.3.256") == False
 
 def test_non_numeric_ips():
     assert validate("abc.def.ghi.jkl") == False
