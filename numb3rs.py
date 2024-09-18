@@ -8,12 +8,16 @@ def validate(ip):
     match = re.match(pattern, ip)
 
     if match:
-        octets = match.groups()
-        for octet in octets:
-            if not (0 <= int(octet) <= 255):
-                return False
-        return True
+        try:
+            octets = match.groups()
+            for octet in octets:
+                if not (0 <= int(octet) <= 255):
+                    return False
+            return True
+        except ValueError:
+            return False
     return False
+
 
 
 if __name__ == "__main__":
