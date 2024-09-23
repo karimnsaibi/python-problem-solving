@@ -8,14 +8,12 @@ def check(date_str):
         datetime.strptime(date_str, '%Y-%m-%d')
         return True
     except ValueError:
-        return False
+        sys.exit('Invalid date')
 
 def main():
     bd = input('Date of birth: ')
     if check(bd):
         ...
-    else:
-        sys.exit('Invalid date')
 
 
 if __name__ == "__main__":
