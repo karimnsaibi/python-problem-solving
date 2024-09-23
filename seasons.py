@@ -1,4 +1,3 @@
-here's this code and i need u to implement a test code that tests it via pytest library
 import sys
 from datetime import date, datetime
 import inflect
@@ -11,11 +10,14 @@ def check(date_str):
     except ValueError:
         sys.exit('Invalid date')
 
-def main():
-    bd = check(input('Date of birth: '))
+def calculate_days_in_minutes(bd):
     today = datetime.today()
     p = inflect.engine()
-    print(p.number_to_words((today-bd).days*24*60, andword=""),'days')
+    return p.number_to_words((today - bd).days * 24 * 60, andword="")
+
+def main():
+    bd = check(input('Date of birth: '))
+    print(calculate_days_in_minutes(bd), 'days')
 
 if __name__ == "__main__":
     main()
