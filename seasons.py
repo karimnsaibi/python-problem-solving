@@ -1,5 +1,5 @@
 import sys
-from datetime import date and datetime
+from datetime import date, datetime
 import inflect
 
 parse_date = lambda date_str: datetime.strptime(date_str, '%Y-%m-%d')
@@ -14,7 +14,7 @@ def main():
     bd = check(input('Date of birth: '))
     today = datetime.today()
     p = inflect.engine()
-    print(p.number_to_words((), andword=""))
+    print(p.number_to_words((today-bd).days, andword=""))
 
 if __name__ == "__main__":
     main()
