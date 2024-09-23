@@ -1,6 +1,7 @@
 import pytest
-from code import check, calculate_days_in_minutes
+from seasons import check, calculate_days_in_minutes
 from datetime import datetime
+import inflect
 
 def test_check_valid_date():
     assert check("2000-01-01") == datetime(2000, 1, 1)
