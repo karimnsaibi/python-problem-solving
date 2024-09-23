@@ -14,7 +14,7 @@ def test_str():
     assert str(jar) == ""
     jar.deposit(3)
     assert str(jar) == "🍪🍪🍪"
-
+pip
 def test_deposit():
     jar = Jar(5)
     jar.deposit(3)
