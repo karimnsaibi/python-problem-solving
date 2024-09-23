@@ -1,3 +1,4 @@
+here's this code and i need u to implement a test code that tests it via pytest library
 import sys
 from datetime import date, datetime
 import inflect
