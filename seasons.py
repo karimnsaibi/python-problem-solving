@@ -1,7 +1,7 @@
 import sys
-from datetime import date
+from datetime import date and datetime
 
-def is_valid_date(date_str):
+def check(date_str):
     try:
         datetime.strptime(date_str, '%Y-%m-%d')
         return True
