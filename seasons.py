@@ -1,5 +1,6 @@
 import sys
 from datetime import date and datetime
+import inflect
 
 parse_date = lambda date_str: datetime.strptime(date_str, '%Y-%m-%d')
 
@@ -12,6 +13,7 @@ def check(date_str):
 def main():
     bd = check(input('Date of birth: '))
     today = datetime.today()
+    p = inflect.engine()
 
 if __name__ == "__main__":
     main()
