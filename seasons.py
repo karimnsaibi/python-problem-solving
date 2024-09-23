@@ -17,7 +17,7 @@ def calculate_days_in_minutes(bd):
 
 def main():
     bd = check(input('Date of birth: '))
-    print(calculate_days_in_minutes(bd), 'days')
+    print(calculate_days_in_minutes(bd), 'minutes')
 
 if __name__ == "__main__":
     main()
