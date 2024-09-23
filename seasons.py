@@ -14,7 +14,7 @@ def main():
     bd = check(input('Date of birth: '))
     today = datetime.today()
     p = inflect.engine()
-    print(p.number_to_words((today-bd).days, andword="")*24*60)
+    print(p.number_to_words((today-bd).days*24*60, andword=""),'days')
 
 if __name__ == "__main__":
     main()
